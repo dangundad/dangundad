@@ -1,34 +1,84 @@
 # Hi there, I'm DangunDad (단군대디) 👋
 
 <p align="left">
+  <a href="https://play.google.com/store/apps/dev?id=6394874508156155344"><img src="https://img.shields.io/badge/Google_Play-169_apps-414141?style=flat&logo=google-play&logoColor=white" alt="Google Play 169 apps" /></a>
+  <a href="https://apps.apple.com/developer/id6800974518"><img src="https://img.shields.io/badge/App_Store-19_apps-000000?style=flat&logo=app-store&logoColor=white" alt="App Store 19 apps" /></a>
+  <a href="https://dangundad.co.kr"><img src="https://img.shields.io/badge/Web_tools-43-0E75B6?style=flat&logo=cloudflare&logoColor=white" alt="Free web tools 43" /></a>
   <img src="https://komarev.com/ghpvc/?username=dangundad&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Fastlane-00F2A8?style=flat&logo=fastlane&logoColor=black" alt="Fastlane" />
 </p>
 
-> 🚀 **Solo App Creator & Automation Systems Architect**  
-> 모바일 앱 기획부터 11개국 현지화(ASO), 인앱 결제, 멀티 플랫폼 빌드 및 스토어 무인 배포 자동화까지 풀사이클을 구축하고 운영하는 1인 인디 개발자입니다.  
-> 110개 이상의 Google Play 프로덕션 출시 앱과 실용적인 웹 서비스·자동화 도구를 지속적으로 개발하고 있습니다.
+> **1인 앱 개발자 · 스토어 배포 자동화 설계자**
+>
+> Flutter로 앱을 만들고, 스토어 등록정보·인앱 결제·빌드·심사 제출을 자동화해 **Google Play와 App Store에 직접 배포**합니다.
+> 웹 도구는 Next.js로 만들어 Cloudflare Workers 위에 무료로 올려 운영합니다.
+
+| | 규모 (2026-12 기준) |
+| :--- | :--- |
+| Google Play 공개 앱 | **169개** |
+| App Store 공개 앱 | **19개** |
+| 무료 웹 도구 | **43개** + 독립 사이트 5개 |
+| Flutter 앱 저장소 | **285개** |
+| 스토어 현지화 | **11개 언어** — ko · en · ja · zh-Hant · de · fr · es · pt-BR · ru · id · ar |
+
+🛍 **스토어 전체 보기** — [Google Play 개발자 페이지](https://play.google.com/store/apps/dev?id=6394874508156155344) · [App Store 개발자 페이지](https://apps.apple.com/developer/id6800974518) · [앱 카탈로그](https://store.dangundad.co.kr)
 
 ---
 
-### 📊 GitHub & Development Statistics
+### 📱 대표 앱
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dangundad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="DangunDad GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dangundad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
-</p>
+스토어에서 실제로 내려받을 수 있는 앱 중 기술적으로 가장 공들인 6개입니다.
+
+| 앱 | 소개 | 다운로드 | 스토어 |
+| :--- | :--- | :---: | :--- |
+| 🚨 **경찰 사이렌** | 경찰차·소방차·구급차 사이렌과 경광등을 재현한 스테디셀러 | 5만+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.siren) |
+| 🧲 **금속탐지기** | 자기장 센서로 금속을 찾아내는 실시간 탐지기 | 1만+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.metal.detector) |
+| 🧠 **MBTI 검사** | 16가지 성격유형 검사와 유형별 해설 | 1만+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.mbti) [![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/app/id6807754915) |
+| ✨ **AI 사진 화질 개선** | 흐릿한 사진을 4배로 선명하게 복원하는 온디바이스 비전 앱 | 500+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.photo.upscaler) |
+| 📄 **한글뷰어 (HWP)** | HWP·HWPX 문서를 열고 고치고 PDF로 저장하는 뷰어·편집기 (Rust/WASM 한글 엔진) | 100+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.hwp) [![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/app/id6826853342) |
+| ⌨️ **타자연습** | 타이핑 속도·정확도·오타 유형을 분석하는 연습 앱 | 100+ | [![Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dangundad.typing.speed.trainer) [![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/app/id6806270692) |
 
 ---
 
-### 🛠 Tech Stack & Tools
+### 🌐 무료 웹 도구 — [dangundad.co.kr](https://dangundad.co.kr)
+
+<div align="center">
+  <em>계산기 · 심리 테스트 · 감각 테스트 · 미니게임 · 문서 도구 — 가입 없이 브라우저에서 바로.</em><br />
+  <sub>Next.js 정적 export + Cloudflare Workers (무료 플랜) · 서비스마다 서브도메인</sub>
+</div>
+
+| 사이트 | 무엇을 하는 곳인지 |
+| :--- | :--- |
+| 🌐 **[dangundad.co.kr](https://dangundad.co.kr)** | 무료 웹 도구 **43개** 포털 — 만 나이·평수·퍼센트 계산기, 상식 퀴즈, 밸런스 게임, 감각 테스트, 타자 레이스, 디지털 목탁 등 |
+| 📊 **[godata.kr](https://godata.kr)** | 한국은행 ECOS·World Bank 공공 통계를 해설과 함께 읽는 사이트 |
+| 🗂 **[tabtools.app](https://tabtools.app)** | 업로드 없이 브라우저 안에서 도는 파일 도구 — [동영상](https://video.tabtools.app) · [이미지](https://image.tabtools.app) · [MP3](https://mp3.tabtools.app) · [PDF](https://pdf.tabtools.app) · [워터마크](https://mark.tabtools.app) |
+| 🔥 **[hotup.kr](https://hotup.kr)** | 커뮤니티·뉴스 인기글을 한눈에 모아 보는 곳 |
+| 💰 **[jiwonup.kr](https://jiwonup.kr)** | 받을 수 있는 정부 지원금·세금·혜택을 쉽게 정리 |
+| 🇰🇷 **[kjuso.com](https://kjuso.com)** | 도로명주소를 영문 주소로 바꿔 주는 변환·검색 서비스 |
+
+<sub>토스 앱인토스 미니앱(오늘 뭐먹지? · 밸런스게임 · 커피값 절약 계산기 · 대출이자 계산기)도 React + Vite + TDS로 만들었습니다.</sub>
+
+---
+
+### ⚙️ 스토어 배포 자동화
+
+| 저장소 | 역할 |
+| :--- | :--- |
+| **[_automation](https://github.com/dangundad/_automation)** | 앱 폴더에 마크다운 문서 하나만 두면 **11개 언어 등록정보 · 인앱 결제 3종 · AAB/IPA 빌드 · TestFlight/Play 업로드**까지 한 줄 명령으로 처리하는 배포 허브 (Flutter 앱 285개 규모) |
+| **[_appstore](https://github.com/dangundad/_appstore)** | iOS 심사 진행표 — 앱별 단계·ASC 상태·반려 사유와 대응을 기록하고, 4.3 중복·보류 판단을 로드맵으로 관리 |
+
+```bash
+./store.sh ios init     # 구글 문서 → 애플 등록정보·IAP 문서 자동 생성
+./store.sh ios push     # 11개 언어 스토어 등록정보 반영
+./play.sh  ios beta     # 빌드 + TestFlight 업로드
+```
+
+---
+
+### 🛠 Tech Stack
 
 <table>
   <tr>
-    <td width="22%"><b>Mobile & Client</b></td>
+    <td width="22%"><b>Mobile</b></td>
     <td>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
@@ -39,14 +89,23 @@
     </td>
   </tr>
   <tr>
-    <td><b>Web & Mini-Apps</b></td>
+    <td><b>Web</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
       <img src="https://img.shields.io/badge/Toss_TDS-0064FF?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/Google_AdMob-EA4335?style=flat-square&logo=googleadmob&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Gemini-8E44AD?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -54,153 +113,31 @@
     <td>
       <img src="https://img.shields.io/badge/Fastlane-00F2A8?style=flat-square&logo=fastlane&logoColor=black" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Play_Console-414141?style=flat-square&logo=google-play&logoColor=white" />
+      <img src="https://img.shields.io/badge/App_Store_Connect-000000?style=flat-square&logo=app-store&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" />
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
     </td>
   </tr>
-  <tr>
-    <td><b>Cloud & Growth</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Google_Play_Console-414141?style=flat-square&logo=google-play&logoColor=white" />
-      <img src="https://img.shields.io/badge/App_Store_Connect-000000?style=flat-square&logo=app-store&logoColor=white" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-      <img src="https://img.shields.io/badge/Google_AdMob-EA4335?style=flat-square&logo=google-admob&logoColor=white" />
-      <img src="https://img.shields.io/badge/Google_Gemini-8E44AD?style=flat-square&logo=google-bard&logoColor=white" />
-    </td>
-  </tr>
 </table>
 
 ---
 
-### 📱 Google Play 프로덕션 배포 대표 앱 6선 (Featured Apps)
+### 📊 GitHub Stats
 
-Google Play Console 프로덕션(Production) 트랙에 정식 출시되어 서비스 중인 113개 앱 중 기술적 완성도와 사용자 반응이 가장 뛰어난 **대표 6개 프로젝트**입니다.
-
-<table>
-  <thead>
-    <tr>
-      <th width="26%">프로젝트 / 앱</th>
-      <th width="54%">소개 및 핵심 기술</th>
-      <th width="20%">스토어 바로가기</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <b>🎙️ Vocal Remover</b><br>
-        <code>vocal_remover</code>
-      </td>
-      <td>
-        <b>보컬 제거: MR 반주 만들기</b><br>
-        온디바이스 AI 사운드 프로세싱을 통해 곡에서 보컬을 정밀 분리하고 고음질 반주를 생성하는 오디오 유틸리티.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.vocal.remover">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🚨 Police Siren</b><br>
-        <code>siren</code>
-      </td>
-      <td>
-        <b>경찰 사이렌 (소방차, 구급차 시뮬레이터)</b><br>
-        전 세계 5만+ 다운로드를 기록한 스테디셀러. 다양한 국가별 긴급차량 경광등 애니메이션과 고출력 사이렌 사운드 지원.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.siren">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>✨ AI Photo Enhancer</b><br>
-        <code>photo_upscaler</code>
-      </td>
-      <td>
-        <b>AI 사진 화질 개선: 4배 고화질 확대</b><br>
-        흐릿한 사진이나 저해상도 이미지를 딥러닝 기반 온디바이스 알고리즘으로 노이즈 없이 4배 선명하게 복원하는 비전 툴.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.photo.upscaler">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🧸 Teenieping Quiz</b><br>
-        <code>tiniping_quiz</code>
-      </td>
-      <td>
-        <b>티니핑 퀴즈: 이름·초성 맞히기</b><br>
-        인기 캐릭터의 실루엣과 초성을 보고 이름을 맞히는 팬 퀴즈 게임. 전 시즌 캐릭터 도감 및 스티커 수집 시스템 탑재.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.tiniping.quiz">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>📺 Live TV</b><br>
-        <code>live_tv</code>
-      </td>
-      <td>
-        <b>실시간 TV: 온에어 방송 채널</b><br>
-        지상파, 종편, 케이블 실시간 방송을 고화질로 시청할 수 있는 초경량 온에어 미디어 플레이어.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.livetv">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🔊 Volume Up</b><br>
-        <code>volumeup</code>
-      </td>
-      <td>
-        <b>볼륨업: 소리 증폭기 & 5밴드 EQ</b><br>
-        스마트폰 기본 볼륨 한계를 넘어서는 200% 사운드 부스트 및 장르별 5밴드 이퀄라이저·베이스 부스터.
-      </td>
-      <td>
-        <a href="https://play.google.com/store/apps/details?id=com.dangundad.volumeup">
-          <img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Play Store" />
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
-### ⚡ Toss Mini-Apps & Web Tools (토스 미니앱 & 웹 서비스)
-
-* 🍱 **[오늘 뭐먹지?](https://github.com/dangundad/today_menu)** — AI 점심 메뉴 추천 (앱인토스 미니앱, React + Vite + TDS)
-* ⚖️ **[밸런스게임](https://github.com/dangundad/balance_game)** — 일상 속 밸런스 게임 미니앱 (앱인토스)
-* ☕ **[커피값 절약 계산기](https://github.com/dangundad/coffee_calc)** — 커피 소비 절약 시뮬레이터 (앱인토스)
-* 💰 **[대출이자 계산기](https://github.com/dangundad/loan_calc)** — 간편 원리금 균등 상환 계산기 (앱인토스)
-* 🏢 **[Bizno](https://github.com/dangundad/bizno)** — 국세청 API 기반 사업자등록번호 진위 및 휴폐업 조회 서비스 (Next.js)
-* ✈️ **[DutyCalc](https://github.com/dangundad/duty-calc)** — 해외직구 예상 관세 및 부가세 계산기 (Next.js)
-* 📅 **[HolidayCalc](https://github.com/dangundad/holiday-calc)** — 한국 공휴일 및 D+N 영업일 계산기 (Next.js)
-
----
-
-### ⚙️ Automation Core Hub
-
-* 🚀 **[_automation](https://github.com/dangundad/_automation)**: 150여 개 Flutter 앱의 스토어 배포 자동화 허브
-  * 각 앱 폴더에 마크다운(`docs/store/`) 하나만 두면, 명령어 한 줄로 **11개국 다국어 등록정보 현지화, 인앱 결제 3종 등록, AAB/IPA 빌드 및 TestFlight / Play Console 배포**를 100% 자동 처리하는 올인원 시스템입니다.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dangundad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="DangunDad GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dangundad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
 
 ---
 
 <p align="center">
-  <sub>Designed & Maintained by <a href="https://github.com/dangundad">@dangundad</a></sub>
+  <a href="https://dangundad.co.kr">웹 도구</a> ·
+  <a href="https://store.dangundad.co.kr">앱 카탈로그</a> ·
+  <a href="https://play.google.com/store/apps/dev?id=6394874508156155344">Google Play</a> ·
+  <a href="https://apps.apple.com/developer/id6800974518">App Store</a>
+  <br />
+  <sub>Designed &amp; Maintained by <a href="https://github.com/dangundad">@dangundad</a></sub>
 </p>
